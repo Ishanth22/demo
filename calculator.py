@@ -1,0 +1,5 @@
+print('Enter numbers')
+a=int(input())
+b=int(input())
+print("sum:",( a+b))
+print("sub:",( a-b))
